@@ -8,6 +8,8 @@ env/
 venv/
 .pytest_cache/
 
+*.zip
+
 # specific ignores
 .git/
 .gitignore
