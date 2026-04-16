@@ -1,0 +1,19 @@
+# Python-specific ignores
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python/
+env/
+venv/
+.pytest_cache/
+
+# specific ignores
+.git/
+.gitignore
+
+# Docker-specific ignores
+Dockerfile
+dist/
+build/
+*.egg-info/

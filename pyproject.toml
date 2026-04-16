@@ -1,0 +1,17 @@
+[project]
+name = "goit-ds-hw-01"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Volodymyr Meleshchenko",email = "vovchik357@gmail.com"}
+]
+readme = "README.md"
+requires-python = "3.13.1"
+dependencies = []
+
+[tool.poetry]
+packages = [{include = "goit_ds_hw_01", from = "goit-ds-hw-01/src"}]
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
